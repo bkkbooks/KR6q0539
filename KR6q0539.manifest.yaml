@@ -1,0 +1,523 @@
+canonical_identifier: bkk:krp/KR6q0539/v1
+canonical_location: https://kanripo.org/bkk/KR6q0539/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 三峰半水元禪師語錄
+  identifiers:
+    alt_id:
+    - J38nB420
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J38/J38nB420.xml
+    old_id: J38nB420
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0539_000.yaml, hash: 'sha256:e4d381889d23d2c33d0237a7e9e6f8359a2bdb0d3d6bb5c1ca32d294b86dee35'}
+  - {seq: 1, filename: KR6q0539_001.yaml, hash: 'sha256:41974049027f6bbe41c30643399765e5dbdfa27f4b60b14827edb07dcd160c57'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0539_000.markers.yaml, hash: 'sha256:95784f0ec88576a196891878d75236ff70f25c85d6530eae1370323cab60064a'}
+  - {seq: 1, role: markers, filename: assets/KR6q0539_001.markers.yaml, hash: 'sha256:94c16513250859617ce17acc7e12dad2437ef676cf038b4e8a217ce4f514a12c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0539_J_000-mulu-1
+    span:
+    - front
+    - 173
+    - 173
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 3145
+  label: 半水元禪師語錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-2
+    span:
+    - body
+    - 1450
+    - 1450
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-3
+    span:
+    - body
+    - 1655
+    - 1655
+  label: 頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-4
+    span:
+    - body
+    - 1745
+    - 1745
+  label: 印偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-5
+    span:
+    - body
+    - 1747
+    - 1747
+  label: 舌端光長
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-6
+    span:
+    - body
+    - 1779
+    - 1779
+  label: 月朗光靜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-7
+    span:
+    - body
+    - 1811
+    - 1811
+  label: 天目光昶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-8
+    span:
+    - body
+    - 1843
+    - 1843
+  label: 霜峰光皚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-9
+    span:
+    - body
+    - 1875
+    - 1875
+  label: 萬竹光盈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-10
+    span:
+    - body
+    - 1907
+    - 1907
+  label: 至觀光大
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-11
+    span:
+    - body
+    - 1942
+    - 1942
+  label: 惺然光深
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-12
+    span:
+    - body
+    - 1974
+    - 1974
+  label: 波生光榮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-13
+    span:
+    - body
+    - 2009
+    - 2009
+  label: 蒼梧光華
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-14
+    span:
+    - body
+    - 2041
+    - 2041
+  label: 一葦光真
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-15
+    span:
+    - body
+    - 2073
+    - 2073
+  label: 雲空光六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-16
+    span:
+    - body
+    - 2105
+    - 2105
+  label: 雜偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-17
+    span:
+    - body
+    - 2107
+    - 2107
+  label: 中秋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-18
+    span:
+    - body
+    - 2129
+    - 2129
+  label: 寄白雲菴長老
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-19
+    span:
+    - body
+    - 2155
+    - 2155
+  label: 復謝相公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-20
+    span:
+    - body
+    - 2187
+    - 2187
+  label: 寄丘相公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-21
+    span:
+    - body
+    - 2219
+    - 2219
+  label: 寄非九相公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-22
+    span:
+    - body
+    - 2252
+    - 2252
+  label: 寄何居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-23
+    span:
+    - body
+    - 2284
+    - 2284
+  label: 寄水月
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-24
+    span:
+    - body
+    - 2315
+    - 2315
+  label: 丙寅歲戲贈羅生員丁卯果應經魁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-25
+    span:
+    - body
+    - 2356
+    - 2356
+  label: 示容維住中峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-26
+    span:
+    - body
+    - 2390
+    - 2390
+  label: 本師誕辰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-27
+    span:
+    - body
+    - 2422
+    - 2422
+  label: 壽蘇相公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-28
+    span:
+    - body
+    - 2454
+    - 2454
+  label: 壽韋心培
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-29
+    span:
+    - body
+    - 2486
+    - 2486
+  label: 壽張相公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-30
+    span:
+    - body
+    - 2518
+    - 2518
+  label: 壽何相公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-31
+    span:
+    - body
+    - 2550
+    - 2550
+  label: 示野川居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-32
+    span:
+    - body
+    - 2583
+    - 2583
+  label: 示永證居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-33
+    span:
+    - body
+    - 2616
+    - 2616
+  label: 示金居士養母
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-34
+    span:
+    - body
+    - 2650
+    - 2650
+  label: 示一惺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-35
+    span:
+    - body
+    - 2681
+    - 2681
+  label: 示敏然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-36
+    span:
+    - body
+    - 2712
+    - 2712
+  label: 示自然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-37
+    span:
+    - body
+    - 2743
+    - 2743
+  label: 示不喏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-38
+    span:
+    - body
+    - 2774
+    - 2774
+  label: 示一葦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-39
+    span:
+    - body
+    - 2801
+    - 2801
+  label: 示語峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-40
+    span:
+    - body
+    - 2832
+    - 2832
+  label: 示波生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-41
+    span:
+    - body
+    - 2887
+    - 2887
+  label: 贈天敏法孫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-42
+    span:
+    - body
+    - 2920
+    - 2920
+  label: 示笑梅玄孫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-43
+    span:
+    - body
+    - 2953
+    - 2953
+  label: 示大有玄孫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-44
+    span:
+    - body
+    - 2986
+    - 2986
+  label: 示笑石
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-45
+    span:
+    - body
+    - 3017
+    - 3017
+  label: 示天敏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-46
+    span:
+    - body
+    - 3048
+    - 3048
+  label: 山居
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0539_J_001-mulu-47
+    span:
+    - body
+    - 3078
+    - 3078
+  label: 師于康熙三十年歲在辛未前七月初二日未時示微恙召眾分剖常住訖舉筆書偈云
+  type: mulu
+  level: 1
+hash: sha256:547146874e5bc95214871cd102eeb59b4092a1f88076982cd92a42668934d74d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

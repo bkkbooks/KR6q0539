@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0539/j/v1/juan/0
+seq: 0
+front:
+  text: 序三峰半水元禪師受尸羅于石谷吾姪得印偈于大吼吾兄實雙桂先老人嫡孫也偶惺然禪人于辛未冬來華岩結制時以機鋒相觸雖無來歷亦似有膽老僧痛與一頓搭卻不録忽又入室自欣所以悔見豫之晚云受三峰記莂乃出所録稿請豫正序豫喜其忠而義孝而公遂不辭為之正見其編中有頌三關語本色快暢可録遂前後刈蠲僅存其可傳者一十二篇并為之序時康熙辛未歲花朝月補天日也華岩玉老僧識法弟不厭代刻目録上堂二十則小參二則茶話一則機緣五則頌古一則印偈十一首雜偈二十二首
+  hash: sha256:65bb88a41f3e460619693e2d85e707345eb835fffe10a70e0e4c754aa45109cc
+  markers:
+  - {type: 其他, offset: 173, content: 目錄, id: KR6q0539_J_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三峰半水元禪師語錄
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J38/J38nB420.xml
+    old_id: J38nB420
+hash: sha256:e4d381889d23d2c33d0237a7e9e6f8359a2bdb0d3d6bb5c1ca32d294b86dee35
