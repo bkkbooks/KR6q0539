@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0539_000.yaml, hash: 'sha256:e4d381889d23d2c33d0237a7e9e6f8359a2bdb0d3d6bb5c1ca32d294b86dee35'}
-  - {seq: 1, filename: KR6q0539_001.yaml, hash: 'sha256:41974049027f6bbe41c30643399765e5dbdfa27f4b60b14827edb07dcd160c57'}
+  - {seq: 0, filename: KR6q0539_000.yaml, hash: 'sha256:ce06e3f6b6f1ebd78f2eaffd8da03b549ff7eb978410d91d78f210deee3fec2c'}
+  - {seq: 1, filename: KR6q0539_001.yaml, hash: 'sha256:01e3bdfe60441cdfa6949b67ac261331503dd2ddc8851a3c195e0833609f3e32'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0539_000.markers.yaml, hash: 'sha256:95784f0ec88576a196891878d75236ff70f25c85d6530eae1370323cab60064a'}
-  - {seq: 1, role: markers, filename: assets/KR6q0539_001.markers.yaml, hash: 'sha256:94c16513250859617ce17acc7e12dad2437ef676cf038b4e8a217ce4f514a12c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0539_000.markers.yaml, hash: 'sha256:26d5053eb4cda85b112084410635fecd1a4c80f3d0340198d82ebeb0c46a33b8'}
+  - {seq: 1, role: markers, filename: assets/KR6q0539_001.markers.yaml, hash: 'sha256:340aa1f27e211d3f97d8dfd35baed5f7fd82696a419fb17cc494b7e93d91b6f6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -517,7 +517,4 @@ table_of_contents:
   label: 師于康熙三十年歲在辛未前七月初二日未時示微恙召眾分剖常住訖舉筆書偈云
   type: mulu
   level: 1
-hash: sha256:547146874e5bc95214871cd102eeb59b4092a1f88076982cd92a42668934d74d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:311dc9f38c6d3fd3cfd0bbfc874eb1d180112b9532606af0574e24dad2ec415e
