@@ -21,17 +21,17 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0539_000.yaml, hash: 'sha256:e4d381889d23d2c33d0237a7e9e6f8359a2bdb0d3d6bb5c1ca32d294b86dee35'}
+  - {seq: 0, filename: KR6q0539_000.yaml, hash: 'sha256:8de5e7d7de8013904663869227262179606ccd40db65ad8478f10427a7a0bb23'}
   - {seq: 1, filename: KR6q0539_001.yaml, hash: 'sha256:d435a52b7384c06a1ba7f95f45ea08b23c243ac755428d3a8d084e68766d2896'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0539_000.markers.yaml, hash: 'sha256:b13afecc8c5ae78d391791fbd1d07eb61b0026d56073b2c624b399c95a2ff37c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0539_000.markers.yaml, hash: 'sha256:41f551f195ab9ef1364c74bfa594cefd8447a1864be621796f184a299aaff232'}
   - {seq: 1, role: markers, filename: assets/KR6q0539_001.markers.yaml, hash: 'sha256:6814785c60b2f17b5fcb651d11aa9e4b0af3a94201d12100b55ee2646683924b'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0539_J_000-mulu-1
     span:
-    - front
+    - body
     - 173
     - 173
   label: 目錄
@@ -517,7 +517,7 @@ table_of_contents:
   label: 師于康熙三十年歲在辛未前七月初二日未時示微恙召眾分剖常住訖舉筆書偈云
   type: mulu
   level: 1
-hash: sha256:cd3cd7827c4ebd8e0c8ab58d709f9f987bc7a404f247f45867e73aa9aecc3c0e
+hash: sha256:81ffc22a5376182266660e605025131c113aff679c6409b9b32ae22aa278f2a6
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
